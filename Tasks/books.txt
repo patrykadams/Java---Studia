@@ -1,0 +1,4 @@
+ISBN123|Przykładowa Książka|Autor XYZ|250
+ISBN456|Inna Książka|Autor ABC|350
+ISBN789|Książka Testowa|Autor DEF|200
+ISBN012|Książka Przykładowa|Autor GHI|400
