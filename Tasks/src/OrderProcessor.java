@@ -159,7 +159,10 @@ public class OrderProcessor {
                     orderManager.removeItemFromOrder(removeIndex - 1, removeItem);
                     break;
                 case 5:
-                    System.out.println("Podaj indeks zamówienia:");
+                    System.out.println(
+                        
+                        
+                        "Podaj indeks zamówienia:");
                     int priceIndex = scanner.nextInt();
                     scanner.nextLine(); 
                     double totalPrice = orderManager.calculateTotalPrice(priceIndex - 1);
